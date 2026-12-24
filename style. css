@@ -1,9 +1,10 @@
 /* CSS Variables */
 :root {
     --primary-color: #263b80;
+    --secondary-color: #dce6ff;
     --background-color: #f4f6fc;
     --text-color: #333333;
-    --white: #ffffff;
+    --font-family: Arial, sans-serif;
 }
 
 /* General Styling */
@@ -14,56 +15,60 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: var(--font-family);
     background-color: var(--background-color);
     color: var(--text-color);
     line-height: 1.6;
 }
 
-/* Header */
-header {
+/* Navigation */
+nav {
     background-color: var(--primary-color);
-    color: var(--white);
+    color: white;
     padding: 20px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
 }
 
-nav {
+.nav-links {
     display: flex;
-    gap: 20px;
+    gap: 25px;
 }
 
-nav a {
-    color: var(--white);
+.nav-links a {
+    color: white;
     text-decoration: none;
 }
 
-nav a:hover {
-    text-decoration: underline;
+.nav-links a:hover {
+    color: var(--secondary-color);
 }
 
 /* Sections */
 section {
     padding: 60px 8%;
+    text-align: center;
 }
 
 section h2 {
     color: var(--primary-color);
+    margin-bottom: 25px;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
     margin-bottom: 20px;
 }
 
-/* Home Section */
-.home {
-    text-align: center;
-    padding: 100px 20px;
-}
-
-.home h1 {
-    font-size: 36px;
+/* About */
+#about h1 {
     color: var(--primary-color);
+    font-size: 32px;
 }
 
 /* Projects */
@@ -74,40 +79,52 @@ section h2 {
 }
 
 .project-card {
-    background-color: var(--white);
+    background: white;
     padding: 25px;
-    border-radius: 10px;
+    border-radius: 12px;
     border: 1px solid #dddddd;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
     flex: 1;
-    min-width: 220px;
+    min-width: 200px;
+}
+
+.project-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--primary-color);
 }
 
 /* Contact */
 #contact {
-    background-color: var(--white);
+    background-color: var(--secondary-color);
 }
 
 /* Footer */
 footer {
     background-color: var(--primary-color);
-    color: var(--white);
+    color: white;
     text-align: center;
     padding: 20px;
 }
 
 /* Mobile Responsive */
 @media (max-width: 600px) {
-    header {
+    nav {
         flex-direction: column;
         gap: 15px;
     }
 
-    nav {
+    .nav-links {
+        gap: 15px;
         flex-wrap: wrap;
-        justify-content: center;
     }
 
-    .home h1 {
-        font-size: 28px;
+    .project-container {
+        flex-direction: column;
     }
 }
