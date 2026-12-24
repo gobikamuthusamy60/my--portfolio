@@ -9,35 +9,32 @@
 
 <body>
 
-    <!-- Header -->
-    <header>
+    <!-- Navigation -->
+    <nav>
         <h2>Gobika</h2>
-
-        <nav>
-            <a href="#home">Home</a>
+        <div class="nav-links">
             <a href="#about">About</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
-        </nav>
-    </header>
+        </div>
+    </nav>
 
     <main>
 
-        <!-- Home Section -->
-        <section id="home" class="home">
-            <h1>Hello, I'm Gobika!</h1>
-            <h3>Computer Science Engineering Student</h3>
-            <p>Welcome to my personal portfolio website.</p>
-        </section>
-
         <!-- About Section -->
         <section id="about">
-            <h2>About Me</h2>
+            <img src="images/profile.jpg"
+                 alt="Gobika Profile Photo"
+                 class="profile-img">
+
+            <h1>Hi, I'm Gobika!</h1>
+            <h3>Computer Science Engineering Student</h3>
+
             <p>
                 I am a Computer Science Engineering student
-                passionate about technology, programming
-                and web development. I enjoy learning new
-                skills and creating innovative projects.
+                interested in programming, web development
+                and technology. I enjoy learning new skills
+                and creating innovative projects.
             </p>
         </section>
 
@@ -49,26 +46,20 @@
 
                 <div class="project-card">
                     <h3>Music Recommendation System</h3>
-                    <p>
-                        A project that recommends songs
-                        based on user preferences.
-                    </p>
+                    <p>A system that recommends songs based on user preferences.</p>
+                    <a href="#">View Project</a>
                 </div>
 
                 <div class="project-card">
                     <h3>Train Safety App</h3>
-                    <p>
-                        A mobile application designed
-                        to improve railway safety.
-                    </p>
+                    <p>A mobile application concept to improve railway safety.</p>
+                    <a href="#">View Project</a>
                 </div>
 
                 <div class="project-card">
                     <h3>Restaurant Rating Analysis</h3>
-                    <p>
-                        A data analysis project to
-                        understand restaurant ratings.
-                    </p>
+                    <p>A data analysis project to understand restaurant ratings.</p>
+                    <a href="#">View Project</a>
                 </div>
 
             </div>
@@ -78,13 +69,11 @@
         <section id="contact">
             <h2>Contact Me</h2>
             <p>Email: your-email@example.com</p>
-            <p>GitHub: github.com/yourusername</p>
-            <p>LinkedIn: linkedin.com/in/yourusername</p>
+            <p>GitHub: github.com/gobikamuthusamy60</p>
         </section>
 
     </main>
 
-    <!-- Footer -->
     <footer>
         <p>© 2026 Gobika | All Rights Reserved</p>
     </footer>
