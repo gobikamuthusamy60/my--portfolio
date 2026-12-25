@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,22 +10,22 @@
 
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <h2>Gobika</h2>
-        <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
+    <header>
+        <nav>
+            <h2>Gobika</h2>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
 
     <main>
 
-        <!-- About Section -->
         <section id="about">
             <img src="images/profile.jpg"
-                 alt="Gobika Profile Photo"
+                 alt="Gobika's profile photo"
                  class="profile-img">
 
             <h1>Hi, I'm Gobika!</h1>
@@ -38,7 +39,6 @@
             </p>
         </section>
 
-        <!-- Projects Section -->
         <section id="projects">
             <h2>My Projects</h2>
 
@@ -65,11 +65,10 @@
             </div>
         </section>
 
-        <!-- Contact Section -->
         <section id="contact">
             <h2>Contact Me</h2>
-            <p>Email: your-email@example.com</p>
-            <p>GitHub: github.com/gobikamuthusamy60</p>
+            <p>Email: YOUR_EMAIL</p>
+            <p>GitHub: github.com/YOUR_USERNAME</p>
         </section>
 
     </main>
