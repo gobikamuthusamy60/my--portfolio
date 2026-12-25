@@ -22,16 +22,17 @@
         </nav>
     </header>
 
-    <!-- Main Content -->
     <main>
 
         <!-- About Section -->
         <section id="about">
             <h1>About Me</h1>
 
-            <img src="images/IMG_20251001_122727.jpg"
-                 alt="Gobika's profile photo"
-                 class="profile-img">
+            <img
+                src="https://raw.githubusercontent.com/gobikamuthusamy60/my--portfolio/main/images/IMG_20251001_122727.jpg"
+                alt="Gobika's profile photo"
+                class="profile-img"
+            >
 
             <p>
                 Hello! I am Gobika, a Computer Science Engineering
