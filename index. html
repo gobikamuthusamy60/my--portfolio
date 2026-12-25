@@ -1,80 +1,100 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gobika | Portfolio</title>
+    <title>Gobika - Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Header -->
     <header>
         <nav>
             <h2>Gobika</h2>
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
+
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
+    <!-- Main Content -->
     <main>
 
+        <!-- About Section -->
         <section id="about">
-            <img src="images/profile.jpg"
+            <h1>About Me</h1>
+
+            <img src="images/IMG_20251001_122727.jpg"
                  alt="Gobika's profile photo"
                  class="profile-img">
 
-            <h1>Hi, I'm Gobika!</h1>
-            <h3>Computer Science Engineering Student</h3>
-
             <p>
-                I am a Computer Science Engineering student
-                interested in programming, web development
-                and technology. I enjoy learning new skills
-                and creating innovative projects.
+                Hello! I am Gobika, a Computer Science Engineering
+                student interested in programming, web development
+                and technology.
             </p>
         </section>
 
+        <!-- Projects Section -->
         <section id="projects">
-            <h2>My Projects</h2>
+            <h1>My Projects</h1>
 
             <div class="project-container">
 
                 <div class="project-card">
                     <h3>Music Recommendation System</h3>
-                    <p>A system that recommends songs based on user preferences.</p>
+                    <p>
+                        A system that recommends songs based on
+                        user preferences.
+                    </p>
                     <a href="#">View Project</a>
                 </div>
 
                 <div class="project-card">
                     <h3>Train Safety App</h3>
-                    <p>A mobile application concept to improve railway safety.</p>
+                    <p>
+                        A mobile application concept designed
+                        to improve railway safety.
+                    </p>
                     <a href="#">View Project</a>
                 </div>
 
                 <div class="project-card">
                     <h3>Restaurant Rating Analysis</h3>
-                    <p>A data analysis project to understand restaurant ratings.</p>
+                    <p>
+                        A data analysis project to understand
+                        restaurant ratings.
+                    </p>
                     <a href="#">View Project</a>
                 </div>
 
             </div>
         </section>
 
+        <!-- Contact Section -->
         <section id="contact">
-            <h2>Contact Me</h2>
+            <h1>Contact Me</h1>
+
             <p>Email: YOUR_EMAIL</p>
-            <p>GitHub: github.com/YOUR_USERNAME</p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/gobikamuthusamy60">
+                    My GitHub Profile
+                </a>
+            </p>
         </section>
 
     </main>
 
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Gobika | All Rights Reserved</p>
+        <p>© 2026 Gobika. All Rights Reserved.</p>
     </footer>
 
 </body>
