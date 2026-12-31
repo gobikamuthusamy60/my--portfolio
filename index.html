@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Gobika - Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -13,7 +15,11 @@
         <nav>
             <h2>Gobika</h2>
 
-            <ul class="nav-links">
+            <button class="menu-toggle" id="menu-toggle">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -44,27 +50,21 @@
         <section id="projects">
             <h1>My Projects</h1>
 
-            <div class="project-container">
+            <div class="filter-buttons">
+                <button class="filter-btn" data-filter="All">All</button>
 
-                <div class="project-card">
-                    <h3>Music Recommendation System</h3>
-                    <p>A system that recommends songs based on user preferences.</p>
-                    <a href="#">View Project</a>
-                </div>
+                <button class="filter-btn" data-filter="HTML/CSS">
+                    HTML/CSS
+                </button>
 
-                <div class="project-card">
-                    <h3>Train Safety App</h3>
-                    <p>A mobile application concept designed to improve railway safety.</p>
-                    <a href="#">View Project</a>
-                </div>
-
-                <div class="project-card">
-                    <h3>Restaurant Rating Analysis</h3>
-                    <p>A data analysis project to understand restaurant ratings.</p>
-                    <a href="#">View Project</a>
-                </div>
-
+                <button class="filter-btn" data-filter="JavaScript">
+                    JavaScript
+                </button>
             </div>
+
+            <div class="project-container" id="project-container">
+            </div>
+
         </section>
 
         <section id="contact">
@@ -85,6 +85,8 @@
     <footer>
         <p>© 2026 Gobika. All Rights Reserved.</p>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
